@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Idaaray-e-Aasra</string>
+    <string name="title_activity_main">Idaaray-e-Aasra</string>
+    <string name="package_name">com.idaaray.aasra</string>
+    <string name="custom_url_scheme">com.idaaray.aasra</string>
+</resources>
